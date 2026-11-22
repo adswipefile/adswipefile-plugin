@@ -51,8 +51,9 @@ to direct you, tell the user and carry on.
    (ads that entered its top 3 most shown: each `ad_id`, `place` and the place before, `from`),
    `climbing` (ads that moved into its top 3, 10 or 30 most shown, `into_top`; an ad that entered
    the top 3 is not also climbing) and `test_resolved` (ads
-   launched the same day, and how many it `kept` a week on). Its `ad_ids` are Meta ids, not
-   library ids: read ads from step 3 and the `ads` of `list_followed_ads`.
+   launched the same day, and how many it `kept` a week on). Its `ad_ids` (and `kept_ad_ids`, each
+   top 3 `ad_id`) are library ids `get_ads` reads; `unfiled` lists Meta Ad Library links of ads the
+   library has not filed yet.
 5. Read 3 to 6 of the newest filed ads that started in the window with `get_ads` (`compact: true`),
    one call, spread across brands, for their hook (`strategy`), structure, offer and where they land
    (`product_offer.lands_on`). Skip this step when none are filed yet.

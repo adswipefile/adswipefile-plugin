@@ -47,9 +47,9 @@ and offer once to report the brand as missing with `submit_feedback`.
   what each launched, stopped, saw climb into its most shown and kept from a test (fields as the
   `weekly-competitor-review` step 4 reads them). A brand with no weeks has no recorded changes; say
   so and move on.
-- `list_followed_ads` for the newest library ads of those brands. The activity's `ad_ids` are Meta
-  ids that `get_ads` cannot read, so take the ads to read from here, or `list_ads` with the `brand`
-  for a brand not followed.
+- `list_followed_ads` for the newest library ads of those brands. The activity's `ad_ids` are library
+  ids `get_ads` reads; its `unfiled` ads are Meta Ad Library links the library has not filed. Take
+  more ads to read from here, or `list_ads` with the `brand` for a brand not followed.
 - `get_trends` with the brand's niche: formats, hooks and asset types whose share is rising.
 - One `get_ads` call (`compact: true`), 6 to 10 of those recent ads across brands, for their
   `strategy`, format, hook and offer.
