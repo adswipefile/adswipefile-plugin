@@ -1,8 +1,8 @@
 {
   "name": "adswipefile",
   "displayName": "Ad Swipe File",
-  "version": "1.11.2",
-  "description": "Creative strategy in your AI agent: write briefs, ad concepts, hooks and angles, and map your competitors, from a library of real winning ads on Facebook, Instagram, Threads, Messenger and WhatsApp, filed by brand, niche and format.",
+  "version": "1.11.3",
+  "description": "Creative strategy in your AI agent: write briefs, ad concepts, hooks and angles, and map your competitors, from a library of real winning Meta ads on Facebook, Instagram, Threads, Messenger and WhatsApp, filed by brand, niche and format.",
   "author": {
     "name": "Ad Swipe File",
     "email": "hello@adswipefile.com",
@@ -24,6 +24,7 @@
     "ad inspiration",
     "swipe file",
     "ad library",
+    "meta ads",
     "facebook ads",
     "instagram ads",
     "threads ads",
