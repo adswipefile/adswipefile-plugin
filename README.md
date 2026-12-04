@@ -75,27 +75,13 @@ tools reads only: reconnect and approve again to use them.
 
 The plugin talks to one server, `adswipefile.com`. When the assistant calls a
 tool, the tool's arguments, such as a search query or a brand, niche or format,
-are sent to that server. Ad Swipe File records each tool call in its product
-analytics (PostHog): the tool name, the shape of its arguments, timing, how the
-call turned out (how many results, or that nothing matched, the call was refused
-or it failed), errors (an error message built from what the assistant sent, such
-as a refusal, only as its length), the AI client's name and version, and your
-account identifier. Of the arguments it keeps only fixed values: ids, a brand,
-niche or format by its slug (40 characters at most), a choice from a set list such as a sort order, numbers,
-yes-or-no options, how many items a list held, whether a next page was asked
-for, and a workspace by its id, never its name. A search term, or a name given
-where a slug goes, is kept only when it is short (four words and 40 characters
-at most), with anything that looks like an email address or a phone or card
-number replaced; a brand, niche, format or ad the library lacks is recorded
-under the same rule. Everything else you or the assistant wrote (a brief, a
-note, your brand's notes and links, a board's name, a feedback message, a longer
-search) is recorded only as its length. Calls are grouped into sessions by
-account, a new one after 30 minutes without a call; it does not read the
-conversation id an assistant sends or record which AI model it uses. When you
-pick one of the server's ready-made prompts, it records which one, not what you
-typed into it. It does not record the rest of your conversation or the results
-it sends back, only how many, and nothing from your machine is sent. Call logs are kept 24 months, then
-deleted, sooner if you delete your account. See the [privacy
+are sent to that server. Ad Swipe File logs basic operational telemetry in its
+product analytics (PostHog) — the tool name, non-sensitive parameters (free-form
+text such as briefs, notes and long queries is omitted), timing, outcome, error
+status, the AI client's name and version, and your account identifier — to run
+and improve the service. It does not record the rest of your conversation or the
+results it sends back, and nothing from your machine is sent. Call logs are kept
+24 months, then deleted, or sooner if you delete your account. See the [privacy
 policy](https://adswipefile.com/privacy).
 
 ## Scope
