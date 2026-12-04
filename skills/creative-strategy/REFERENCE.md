@@ -1,113 +1,70 @@
 # Creative strategy reference
 
-The one place the creative-strategy skills define their words, their evidence rules and the tools
-they call. Each skill points here instead of repeating it. When this file and a tool's own
-description disagree, the tool is right.
+The one place the creative-strategy skills define their words, evidence rules and job-to-tool mapping. When this file and a tool's own description disagree, the tool is right.
 
 ## Two kinds of evidence
 
 | | Ad Swipe File | The user's own material |
 | --- | --- | --- |
-| Whose ads | Other brands' public Meta ads | The user's brand |
+| Whose ads | Other brands' public ads | The user's brand (`get_my_brand` + user input) |
 | What it knows | Copy, tags, breakdowns, run dates | Product facts, reviews, results |
 | Spend, ROAS, sales | None | The user's own numbers |
 
-- **Winning is the signal.** The ad its brand shows most (`place_in_brand`, `most_shown`) is a
-  winning ad: say so plainly. A long run (`run.days_running`, `sort: "longest_running"`) backs it
-  up. The library holds no spend, ROAS or sales figures, so never invent one. `why_it_works` and
-  `breakdown` say how an ad is built to work. Write "kept running for 94 days".
+- **Winning is the signal.** An ad its brand shows most (`place_in_brand`, `most_shown`) is a winning ad: say so plainly. A long run (`run.days_running`, `sort: "longest_running"`) backs it up. The library holds no spend, ROAS or sales figures, so never invent one; write "kept running for 94 days".
 - **Link every ad.** Each ad cited carries its `url`.
-- **The user's results are the user's.** Numbers about their ads come from them (pasted, uploaded,
-  or another connector). Quote only numbers they gave, and say where each came from.
-- **A quote is a quote.** A customer quote is an exact substring of a review or post the user gave.
-  Paraphrase and your own summaries never pass as customer words.
-- **Competitor customers stay competitor customers.** Reviews of another brand teach the category's
-  language and moments. Label them with the competitor's name in every output; they are never the
-  user's testimonials or proof.
-- **An intended persona is not the audience reached.** An ad made for a persona says who it was
-  made for, not who saw it.
+- **The user's results are the user's.** Quote only numbers the user gave (pasted, uploaded, or another connector), and say where each came from.
+- **A quote is a quote.** A customer quote is an exact substring of a review or post the user gave, never a paraphrase.
+- **Competitor customers stay competitor customers.** Label another brand's reviews with the competitor's name; never present them as the user's testimonials or proof.
+- **An intended persona is not the audience reached.** An ad made for a persona says who it was built for, not who saw it.
 
 ## Words
 
-Ad Swipe File words are used as its tools define them: run, breakdown, brand patterns, visual format,
-hook tactic, board, saved ad, followed brand. The words below are the strategy layer on top.
+Ad Swipe File words follow its tools (`run`, `breakdown`, `brand_patterns`, `visual_format`, `hook_tactic`, `board`, `saved ad`, `followed brand`). Strategy layer on top:
 
-**Anchor**: the one pain or desire a concept is built on, named precisely ("wakes at 3am and can't
-get back to sleep", never "sleep issues"). One anchor per concept.
+**Anchor**: the one pain or desire a concept is built on, named precisely ("wakes at 3am and can't get back to sleep", never "sleep issues"). One anchor per concept.
 
-**Persona**: a group sharing the anchor and a life context: role, routine, constraints, what they
-tried. Two groups are one persona when an ad would tell them the same story. Not a demographic (age,
-gender: a targeting input) and not an audience (a label people claim, like "runners").
+**Persona**: a group sharing the anchor and a life context: role, routine, constraints, what they tried. Two groups are one persona when an ad tells them the same story. Not a demographic or broad audience label.
 
-**Trigger moment**: the concrete event when the anchor stops being background and the persona acts.
-It has a place, a time, usually other people, and a consequence; the test is whether you could film
-it. Each moment moves the persona one awareness stage: problem named (unaware to problem aware),
-decides to fix it (to solution aware), a current fix fails or this product appears (to product
-aware), a reason to act now (to most aware).
+**Trigger moment**: the filmable event (where, when, who, consequence) when the anchor becomes urgent and moves the persona one awareness stage: problem named (unaware to problem aware), decides to fix it (to solution aware), current fix fails or product appears (to product aware), reason to act now (to most aware).
 
-**Angle**: the argument the ad makes for this product, for this persona, in this moment. Usually one
-product truth.
+**Angle**: the argument the ad makes for this product, for this persona, in this moment. Usually one product truth.
 
-**Reason to believe**: why the angle's claim is true: a mechanism, spec, demonstration, number,
-review, authority or guarantee. The angle is the claim; the reason to believe is its backing.
+**Reason to believe**: why the angle's claim is true (mechanism, spec, demo, number, review, authority, guarantee).
 
-**Offer statement**: anchor, persona, trigger moment and angle collapsed into one or two sentences of
-what the product does for this person now, in their words. If you can't tell who it's for or why
-now, it is a tagline. Not the commercial offer (discount, bundle, guarantee).
+**Offer statement**: anchor, persona, trigger moment and angle collapsed into one or two sentences of what the product does for this person now, in their words (not a tagline or commercial discount).
 
-**Mechanic**: how the ad makes the viewer arrive at the point: the move between hook, visual and
-story. Not the hook (the opening) and not the format (the production shape). Vocabulary in
-`pick-creative-mechanic`. The library tags up to two mechanics per ad with those slugs:
-`list_ads` with `mechanic` finds ads built on a move. Ad results don't show the tag, so for one ad,
-read its move from `structure` and `breakdown`. Ads not read yet match no tag filter.
+**Mechanic**: how the ad makes the viewer arrive at the point between hook, visual and story (`list_ads` filters by `mechanic`, up to two per ad; for one ad, read its move from `breakdown.structure_line`, `remix_spec.structure`, and `breakdown.scenes`).
 
-**Funnel job**: what the creative itself has to finish. `close` carries the viewer to a decision
-inside the ad (full proof, a call to action). `click` opens one sharp loop and hands the explaining
-to the landing page or a retarget. `sort` lets the viewer decide "is this for me" across several
-use cases. A gap that is a flaw for `close` is the design for `click`.
+**Funnel job**: `close` (finish decision inside the ad), `click` (open one loop, hand explaining to the landing page), or `sort` (help viewers self-select across use cases).
 
-**Concept**: anchor + persona + awareness stage + trigger moment + angle + offer statement +
-mechanic + format + hook. A concept missing a step is an idea, not a concept.
+**Concept**: anchor + persona + awareness stage + trigger moment + angle + offer statement + mechanic + format + hook. Missing a step means it is an idea, not a concept.
 
-**Awareness stage**: how much the viewer already knows, as `list_ads` filters it with
-`awareness`: `unaware`, `problem-aware`, `solution-aware`, `product-aware`, `most-aware`. Each ad
-carries its `awareness` tag.
+**Awareness stage**: `unaware`, `problem-aware`, `solution-aware`, `product-aware`, `most-aware`.
 
-**Hook**: the opening system: first spoken line, first visual, first on-screen text, read together.
-Its tactic comes from `list_hooks`; each ad carries its `hook_tactic` and `hook_line`, and
-`list_ads` filters on `hook`.
+**Hook**: first spoken line, first visual, first on-screen text read together (`list_hooks` for tactics).
 
-**Visual format**: the production shape (talking head, us vs them, notes app), from
-`list_visual_formats`; `get_format` gives a format's how to tell and how to build.
+**Visual format**: production shape (`list_visual_formats` for slugs, `get_format` for how to tell and build).
 
 ## Tools by job
 
 | Job | Ad Swipe File tools |
 | --- | --- |
-| Find references | `search_library`, `list_ads` (`niche`, `visual_format`, `hook`, `season`, `awareness`, `mechanic`, `status`, `min_days`, `followed`, `sort`) |
-| One brand | `list_ads` with `brand` (first page carries `brand_patterns` and `brand_mix`: offers, landing pages, angles), `get_brand` (`landing_pages`), `list_brands` |
-| Every followed brand | `list_ads` with `followed: true` and `per_brand` (each brand's top N, most shown, one card per creative) |
-| Read ads | `get_ads` (up to 25 per call, `compact: true` for many), `get_ad` (`breakdown` with its `structure`, `why_it_works`, `run`) |
-| Remake an ad | `get_ad` without `compact`: `remix_spec` (`hook`, `angle`, `offer`, `structure`, `beats`, `scenes`, `script`, and `modes` `same_angle`, `new_format`, `other_niche`, each with `keep`, `change`, `brief`) and `make_yours.template` (the script with [slots]) |
-| A brand's weeks | `list_brand_activity` (`weeks` 1 to 12: launched, stopped, entered its top 3, climbing into its most shown, tests resolved; its `ad_ids` are library ids for `get_ads`, `unfiled` the Meta links of ads not filed) |
-| Vocabularies | `list_visual_formats`, `get_format`, `list_hooks`, `list_niches`, `list_formats` |
-| Niche direction | `get_trends` (share of a niche's active ads by format, hook and asset type, 30 days against the 30 before; what brands make more of) |
-| Brand by website | `get_brand_by_domain` |
-| Similar ads | `find_similar_ads` (other brands' ads with the same hook, format or niche) |
-| Competitors | `follow_brand`, `list_followed_brands`, `list_followed_ads`, `unfollow_brand` |
-| Keep references | `save_ad`, `set_ad_note`, `create_board`, `add_ad_to_board`, `list_saved_ads`, `list_boards`, `share_board` |
-| Briefs | `write_brief` (ads embedded as `![Brand · label](ad:<ad id>)`), `set_brief_properties` (brand, owner, `board_id`), `list_briefs`, `get_brief`, `set_brief_status` |
-| Clients apart | `list_workspaces`, then `workspace` on saves, follows and boards |
-| Send to a client | `share_board` (and `unshare_board`) |
-| Report a gap | `submit_feedback` (a missing brand, a wrong tag, a broken result) |
-| Calls left | `get_usage` |
+| Own brand | `get_my_brand` (read before writing hooks, concepts or briefs), `update_my_brand` (when asked; show rewritten notes first) |
+| Find references | `search_library`, `list_ads` (`niche`, `visual_format`, `hook`, `season`, `awareness`, `mechanic`, `offer_type`, `talent`, `status`, `min_days`, `active_month`, `exclude_brand`, `followed`, `sort`: `most_shown` / `longest_running` / `most_variants`, `fields` for strategy tags on cards) |
+| One brand | `list_ads` with `brand` (`brand_patterns`, `brand_mix`), `get_brand`, `list_brands` |
+| Every followed brand | `list_ads` with `followed: true` and `per_brand` |
+| Read ads | `get_ads` (up to 25/call; `compact: true` for list cards at 1 call per 10), `get_ad` (`breakdown.structure_line`, `breakdown.scenes`, `why_it_works`, `signals`; `compact: true` omits `make_yours`, `breakdown.remix`, `remix_spec.scenes`) |
+| Remake an ad | `get_ad` without `compact`: `remix_spec` (`structure`, `modes`, `script`, `scenes`) and `make_yours.template` |
+| A brand's weeks | `list_brand_activity` (`weeks` 1 to 12; `ad_ids` for `get_ads`) |
+| Vocabularies & trends | `list_visual_formats`, `get_format`, `list_hooks`, `list_niches`, `get_trends` |
+| Brand by site / Similar | `get_brand_by_domain`, `find_similar_ads` |
+| Competitors | `follow_brand` (a library brand's slug or name; a brand the library lacks follows nothing and the answer points to `adswipefile.com/app/track`), `list_followed_brands`, `list_followed_ads`, `unfollow_brand` |
+| Keep references | `save_ad`, `set_ad_note`, `create_board`, `add_ad_to_board` (takes `board`, not `board_id`), `list_saved_ads`, `list_boards`, `share_board`, `unshare_board` |
+| Briefs | `write_brief` (`![Brand · label](ad:<id>)`; edits pass `base_version` and `base_at`), `set_brief_properties` (`status`, `owner`, `brand`, `niche`, `board_id`), `set_brief_status`, `list_briefs`, `get_brief`, `list_brief_versions`, `restore_brief_version` |
+| Workspaces | `list_workspaces`, `switch_workspace` (moves this connection only), or pass `workspace` |
+| Gap report & calls left | `submit_feedback`, `get_usage` |
 
 ## Writes
 
-- Ad Swipe File writes change only the user's own saves, notes, follows, boards and briefs. Make one
-  only when the user asked for it or agreed.
-- Each lands in the app, in the same workspace: a brief under Briefs, a board under Boards, a save
-  under Saved, a follow under Track (adswipefile.com/app/track). Say where, with the `url` the tool
-  returned.
-- Strategy outputs (competitor maps, personas, concepts, scripts, learnings) go in the reply, or a
-  file when the client can write files. They are drafts the user approves.
+- Make writes only when the user asks or agrees. Each lands in the same workspace: Briefs, Boards, Saved, Track (`adswipefile.com/app/track`), or Your brand. Say where, with the returned `url`.
+- Strategy outputs (maps, personas, concepts, scripts, learnings) go in the reply or a file when supported.

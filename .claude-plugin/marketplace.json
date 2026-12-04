@@ -1,6 +1,6 @@
 {
   "name": "adswipefile",
-  "description": "Ad library and ad spy for Claude Code: winning Facebook and Instagram ads, competitor ads, hooks and angles from Ad Swipe File, over MCP.",
+  "description": "Creative strategy for Claude Code: briefs, ad concepts, hooks, angles and competitor maps from Ad Swipe File's library of real winning ads, over MCP.",
   "owner": {
     "name": "Ad Swipe File",
     "email": "hello@adswipefile.com",
@@ -10,8 +10,8 @@
     {
       "name": "adswipefile",
       "source": "./",
-      "description": "Ad library and ad spy for Facebook and Instagram ads in your AI agent: find winning ads and competitor ads by brand, niche and format, pull ad examples and ad inspiration, and write hooks, angles and briefs from real ads.",
-      "version": "1.10.0"
+      "description": "Creative strategy in your AI agent: write briefs, ad concepts, hooks and angles, and map your competitors, from a library of real winning ads on Facebook, Instagram, Threads, Messenger and WhatsApp, filed by brand, niche and format.",
+      "version": "1.11.0"
     }
   ]
 }

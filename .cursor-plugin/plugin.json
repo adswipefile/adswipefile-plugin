@@ -1,7 +1,7 @@
 {
   "name": "adswipefile",
-  "version": "1.10.0",
-  "description": "Ad library and ad spy for Facebook and Instagram ads in your AI agent: find winning ads and competitor ads by brand, niche and format, pull ad examples and ad inspiration, and write hooks, angles and briefs from real ads.",
+  "version": "1.11.0",
+  "description": "Creative strategy in your AI agent: write briefs, ad concepts, hooks and angles, and map your competitors, from a library of real winning ads on Facebook, Instagram, Threads, Messenger and WhatsApp, filed by brand, niche and format.",
   "logo": "assets/icon.png",
   "author": {
     "name": "Ad Swipe File",
@@ -11,22 +11,22 @@
   "repository": "https://github.com/adswipefile/adswipefile-plugin",
   "license": "MIT",
   "keywords": [
-    "ad library",
-    "ads library",
-    "facebook ad library",
-    "meta ad library",
-    "ad spy",
+    "creative strategy",
+    "creative brief",
+    "ad concepts",
+    "hooks",
+    "angles",
+    "competitor analysis",
     "winning ads",
     "competitor ads",
     "ad examples",
     "ad inspiration",
     "swipe file",
+    "ad library",
     "facebook ads",
     "instagram ads",
-    "meta ads",
-    "ad research",
-    "creative strategy",
-    "hooks",
-    "angles"
+    "threads ads",
+    "paid social ads",
+    "ad research"
   ]
 }
