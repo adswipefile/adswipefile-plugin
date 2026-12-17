@@ -38,7 +38,7 @@ Check `list_boards` for an existing sprint board; otherwise `create_board` named
 
 ## 4. Ten concepts, filed
 
-Run `concepts-by-tomorrow` from its `get_ads` read onward using stage 2 patterns and a count of 10 (mark concepts "unvalidated" if customer words are thin). After confirming the batch table, call `write_brief` per concept and `set_brief_properties` (`brand`, `niche`, `board_id`). Add every embedded reference ad with `add_ad_to_board` (passing `board`, not `board_id`) and `set_ad_note` naming its concept. Offer `share_board` once (share only on a yes).
+Run `concepts-by-tomorrow` from its `get_ads` read onward using stage 2 patterns and a count of 10 (mark concepts "unvalidated" if customer words are thin). After confirming the batch table, call `write_brief` per concept and `set_brief_properties` (`brand`, `niche`, `board_id`). Add every embedded reference ad with `add_ad_to_board` (passing `board`, not `board_id`) and `set_ad_note` naming its concept. Offer `share_board` once (share only on a yes). If any write tool is refused for write permission, deliver the full concepts and reference links in the reply and note how to reconnect Ad Swipe File with write access.
 
 ## The pack
 

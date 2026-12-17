@@ -25,11 +25,11 @@ For "what's rising" or "trending" in a niche, call `get_trends` with the niche s
 
 ## List and present
 
-- Call `list_ads` with the resolved slugs and a matching `limit`; pass `sort: "longest_running"` for "what's working" or longest-running winners (or `sort: "most_shown"` across brands). Most shown marks a winner; a long run backs it up.
+- Call `list_ads` with the resolved slugs and a matching `limit`; pass `sort: "longest_running"` for "what's working" or longest-running winners (or `sort: "most_shown"` across brands). Highest impressions marks a winner; a long run backs it up.
 - Present each ad with brand, niche, formats, `url` and `image` (when rendered). If fewer match than asked, state the count and offer to widen filters instead of padding.
 - Use `next_cursor` only when asked for more; if a `note` says results were cut short, relay it once with its link and narrow filters.
-- Use `find_similar_ads` for more like a chosen ad, and call `get_ad` / `get_ads` only when full copy or breakdown is needed.
+- Keep the first pass lean (1 to 2 calls: `search_library` or `list_ads`). Use `find_similar_ads` for more like a chosen ad, and call `get_ad` / `get_ads` (`compact: true` for faster scans) only when full copy or breakdown is needed.
 
 ## Keep the ones worth keeping
 
-Offer once (only on a yes) to `save_ad` or file on a board (`create_board`, `add_ad_to_board` passing `board`, `set_ad_note`), landing under Saved and Boards in the app.
+Offer once (only on a yes) to `save_ad` or file on a board (`create_board`, `add_ad_to_board` passing `board`, `set_ad_note`), landing under Saved and Boards in the app. If a write tool is refused on a read-only connection, keep the results in the reply and note that reconnecting Ad Swipe File with write access enables saving.

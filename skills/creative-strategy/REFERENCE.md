@@ -67,4 +67,5 @@ Ad Swipe File words follow its tools (`run`, `breakdown`, `brand_patterns`, `vis
 ## Writes
 
 - Make writes only when the user asks or agrees. Each lands in the same workspace: Briefs, Boards, Saved, Track (`adswipefile.com/app/track`), or Your brand. Say where, with the returned `url`.
+- If a write tool is unavailable or refused on a read-only connection, never dead-end the turn: deliver the full brief, concepts or notes in the reply and tell the user to reconnect Ad Swipe File and approve write access if they want to save to their workspace.
 - Strategy outputs (maps, personas, concepts, scripts, learnings) go in the reply or a file when supported.

@@ -1,6 +1,6 @@
 {
   "name": "adswipefile",
-  "version": "1.11.3",
+  "version": "1.11.5",
   "description": "Creative strategy in your AI agent: write briefs, ad concepts, hooks and angles, and map your competitors, from a library of real winning Meta ads on Facebook, Instagram, Threads, Messenger and WhatsApp, filed by brand, niche and format.",
   "author": {
     "name": "Ad Swipe File",
@@ -41,7 +41,7 @@
     "capabilities": [
       "Creative briefs from real winning ads",
       "Ad concepts, hooks and angles for your product",
-      "Competitor maps: what each rival runs",
+      "Competitor maps: what each competitor runs",
       "Your brand, kept for every brief",
       "Boards to save and share references",
       "Creative strategy skills for your agent"

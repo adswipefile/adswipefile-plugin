@@ -41,7 +41,7 @@ Skip any row the user rules out; change only one variable per row, and mark each
 
 ## 4. File it as one brief
 
-If `write_brief` is available, offer to save the matrix to Briefs in the workspace. On a yes, call `write_brief` with a `title` ("Clone: {brand} {hook tactic} for {product}"), one-line `summary`, and markdown `## ` sections: Source ad (`![Brand · how it is built](ad:<ad id>)` on its own line), Keep, each variant, What to test. Then call `set_brief_properties` (`brand`, `niche`, and `owner` or `board_id` when applicable) and link the brief's `url`. Without `write_brief`, output in the reply.
+If `write_brief` is available, offer to save the matrix to Briefs in the workspace. On a yes, call `write_brief` with a `title` ("Clone: {brand} {hook tactic} for {product}"), one-line `summary`, and markdown `## ` sections: Source ad (`![Brand · how it is built](ad:<ad id>)` on its own line), Keep, each variant, What to test. Then call `set_brief_properties` (`brand`, `niche`, and `owner` or `board_id` when applicable) and link the brief's `url`. If `write_brief` is unavailable or refused for write permission, output the full brief in the reply and note how to reconnect Ad Swipe File with write access.
 
 Offer once to save the source ad (`save_ad`) with a note on what is being cloned (`set_ad_note`).
 

@@ -51,7 +51,7 @@ If the user brings a format, hook, angle, persona or trigger, walk the remaining
 
 ## Each concept as a brief
 
-If `write_brief` is available, offer to save each concept to Briefs (`write_brief` with `title`, one-line `summary`, `## ` sections and `![Brand · how it is built](ad:<ad id>)` embeds; then `set_brief_properties` with `brand`, `niche`, `owner`, `board_id`). Without `write_brief`, output in the reply or a file:
+If `write_brief` is available, offer to save each concept to Briefs (`write_brief` with `title`, one-line `summary`, `## ` sections and `![Brand · how it is built](ad:<ad id>)` embeds; then `set_brief_properties` with `brand`, `niche`, `owner`, `board_id`). If `write_brief` is unavailable or refused for write permission, output the full brief in the reply or a file (and note that reconnecting Ad Swipe File with write access enables saving):
 
 - **Title** (persona + trigger moment) and **Offer statement**.
 - **Nine-step breakdown** (plus reason to believe, funnel job, and customer words it rests on).

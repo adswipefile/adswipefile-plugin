@@ -27,7 +27,7 @@ Key every check to these (never grade a `click` ad like a `close` ad):
 - **Anchor**, **persona** and **awareness stage** (judged by what the viewer must already accept; blaming a familiar problem on an unexpected cause reads cold).
 - **Funnel job**: `close` (finish decision inside the ad), `click` (open a sharp loop, leave details to the landing page, no CTA owed) or `sort` (help viewers self-select fast).
 - **Distribution**: cold in-feed, creator handle or organic followers.
-- **Unexcused floor**: contradictions (footage vs persona, unnamed rival comparison, trailing-off claims).
+- **Unexcused floor**: contradictions (footage vs persona, unnamed competitor comparison, trailing-off claims).
 
 ## 2. The checks (internal)
 

@@ -35,7 +35,7 @@ Present a compact table first (title, persona, stage, format, hook tactic, refer
 
 ## 4. File the briefs
 
-With `write_brief` and user approval: file one brief per concept (`title`: persona + trigger moment; `summary`: offer statement; markdown `## ` sections with `![Brand · what it shows](ad:<ad id>)` embeds), then call `set_brief_properties` (`brand`, `niche`, plus `owner` or `board_id` when applicable; note `add_ad_to_board` takes `board`). Without `write_brief`, output in the reply.
+With `write_brief` and user approval: file one brief per concept (`title`: persona + trigger moment; `summary`: offer statement; markdown `## ` sections with `![Brand · what it shows](ad:<ad id>)` embeds), then call `set_brief_properties` (`brand`, `niche`, plus `owner` or `board_id` when applicable; note `add_ad_to_board` takes `board`). If `write_brief` is unavailable or refused for write permission, output every brief in full in the reply and note how to reconnect Ad Swipe File with write access to save them.
 
 Close with remaining funnel/persona coverage gaps and links to each brief's `url` and Briefs.
 

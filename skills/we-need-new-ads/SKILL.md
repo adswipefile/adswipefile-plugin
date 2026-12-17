@@ -41,7 +41,7 @@ Keep the top 5 to 8 gaps, dropping formats requiring footage or talent the user 
 
 For the top 3 to 5 gaps, outline one ad each: the gap, persona and awareness stage, two hook options, format, and reference ad. (These are starting ideas: pass to `concepts-by-tomorrow` / `generate-ad-concepts` for full briefs, or `clone-winning-ad` to remake one reference directly.)
 
-Offer once each (only on a yes): file as briefs (`write_brief` with `![Brand · what it shows](ad:<ad id>)`, then `set_brief_properties` with `brand`, `niche`, `board_id`) and group the references on a board (`create_board`, `add_ad_to_board` taking `board`, `set_ad_note` naming the gap).
+Offer once each (only on a yes): file as briefs (`write_brief` with `![Brand · what it shows](ad:<ad id>)`, then `set_brief_properties` with `brand`, `niche`, `board_id`) and group the references on a board (`create_board`, `add_ad_to_board` taking `board`, `set_ad_note` naming the gap). If a write tool is refused for write permission, deliver the full briefs in the reply and note how to reconnect Ad Swipe File with write access.
 
 ## Rules
 
